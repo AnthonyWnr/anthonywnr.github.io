@@ -1,0 +1,44 @@
+/* Le site des apps d'Anthony Wonner : aucune police, aucun script, aucun traceur venus d'ailleurs. */
+:root{--fond:#FFF4EE;--encre:#3A2A35;--doux:#6E5A66;--discret:#927F8A;--accent:#E5486A;--carte:#fff;--trait:#F3E4DD}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--encre);font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);font-weight:700;text-decoration:none}
+a:hover{text-decoration:underline}
+.page{max-width:680px;margin:0 auto;padding:28px 20px 56px}
+header.app{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+header.app img{width:64px;height:64px;border-radius:15px;box-shadow:0 4px 14px rgba(122,62,84,.14)}
+header.app .nom{font-weight:900;font-size:22px;line-height:1.2}
+header.app .st{color:var(--discret);font-weight:700;font-size:15px}
+nav.onglets{display:flex;gap:6px;margin:18px 0 26px;background:#F6E6DE;border-radius:14px;padding:4px}
+nav.onglets a{flex:1;text-align:center;padding:9px 10px;border-radius:11px;color:var(--encre);font-size:15.5px}
+nav.onglets a.ici{background:#fff;box-shadow:0 2px 8px rgba(122,62,84,.10)}
+nav.onglets a:hover{text-decoration:none}
+h1{font-size:30px;line-height:1.15;margin:0 0 4px;letter-spacing:-.3px}
+.date{color:var(--discret);font-weight:700;font-size:14.5px;margin:0 0 22px}
+h2{font-size:20px;margin:30px 0 8px;line-height:1.25}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin:5px 0}
+.carte{background:var(--carte);border-radius:20px;padding:18px 20px;box-shadow:0 4px 16px rgba(122,62,84,.07);margin:0 0 14px}
+.carte.bref{border:2px solid #FFD3DE}
+.carte.bref p:last-child{margin-bottom:0}
+.chemin{font-weight:700}
+details{background:var(--carte);border-radius:18px;box-shadow:0 4px 16px rgba(122,62,84,.07);margin:0 0 10px}
+details summary{cursor:pointer;list-style:none;padding:15px 44px 15px 18px;font-weight:800;position:relative}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:18px;top:12px;font-size:22px;color:var(--accent);font-weight:900}
+details[open] summary::after{content:"–"}
+details .reponse{padding:0 18px 14px;color:var(--doux);font-weight:600}
+details .reponse p:last-child{margin-bottom:0}
+.contact{background:#FFE3EA;border-radius:20px;padding:18px 20px;margin:0 0 24px}
+.contact .adresse{font-size:19px}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--trait);color:var(--discret);font-size:14.5px;font-weight:600}
+footer a{color:var(--doux)}
+.apps{display:grid;gap:14px}
+.app-carte{display:flex;gap:16px;align-items:center;background:#fff;border-radius:22px;padding:16px;box-shadow:0 4px 16px rgba(122,62,84,.07)}
+.app-carte img{width:76px;height:76px;border-radius:18px;flex:none}
+.app-carte .nom{font-weight:900;font-size:19px}
+.app-carte p{margin:2px 0 6px;color:var(--doux);font-weight:600;font-size:15.5px;line-height:1.4}
+.app-carte .liens{display:flex;gap:16px;font-size:15px}
