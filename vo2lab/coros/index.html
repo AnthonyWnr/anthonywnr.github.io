@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Retour à VO2 Lab</title>
+<style>
+:root{--fond:#fff;--encre:#1c1c1e;--doux:#6c6c70;--accent:#0a63d6}
+@media (prefers-color-scheme:dark){:root{--fond:#000;--encre:#f2f2f7;--doux:#98989f;--accent:#4da3ff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;
+  background:var(--fond);color:var(--encre);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.5}
+h1{font-size:22px;margin:0 0 10px}
+p{margin:0 0 18px;color:var(--doux)}
+a{color:var(--accent);font-weight:700;text-decoration:none;font-size:19px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Retour à VO2 Lab…</h1>
+  <p>Si l’app ne s’ouvre pas toute seule, touche le lien ci-dessous.</p>
+  <a id="ouvrir" href="fr.anthonywnr.course://coros">Ouvrir VO2 Lab</a>
+</main>
+<script>
+(function () {
+  var q = location.search;
+  var url = "fr.anthonywnr.course://coros" + q;
+  document.getElementById("ouvrir").setAttribute("href", url);
+  if (/[?&](code|error)=/.test(q)) { location.href = url; }
+})();
+</script>
+</body>
+</html>
